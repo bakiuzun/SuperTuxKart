@@ -2,7 +2,6 @@
 Complete TQC Implementation for SuperTuxKart Racing
 Truncated Quantile Critics with BC Initialization
 """
-
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
