@@ -2,4 +2,4 @@ TQC algorithm for SuperTuxKart.
 
 <code> run simulation.py </code>
  
-![SuperTuxKart Demo](demo.gif)
+see demo.mp4 
